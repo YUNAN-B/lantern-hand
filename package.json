@@ -1,0 +1,10 @@
+{
+  "name": "lantern-hand",
+  "version": "1.7.2",
+  "private": true,
+  "description": "燈籠牌局 — 夜市主題的撲克牌型 roguelike 牌組構築遊戲",
+  "scripts": {
+    "test": "node --test tests/engine.test.js",
+    "start": "python3 -m http.server 5173 --bind 127.0.0.1"
+  }
+}

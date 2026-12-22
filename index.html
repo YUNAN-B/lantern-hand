@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#120b2e" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="夜市主題的撲克牌型 roguelike 小遊戲" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="燈籠牌局" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon-180.png" />
+  <link rel="icon" type="image/png" href="icons/icon-192.png" />
+  <title>燈籠牌局 Lantern Hand</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="lights"></div>
+    <div class="lanterns"><span></span><span></span><span></span><span></span><span></span></div>
+  </div>
+  <div id="app"></div>
+  <div id="modal" class="modal hidden"></div>
+  <div id="toast" class="toast"></div>
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/ui.js"></script>
+  <script>
+    // 離線快取只在 HTTPS 上有用；本機開發（localhost）不啟用，改檔案馬上看得到
+    if ('serviceWorker' in navigator && window.isSecureContext && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
